@@ -1,0 +1,11 @@
+services:
+  ntpfix:
+    container_name: ntpfix
+
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+
+    network_mode: host
